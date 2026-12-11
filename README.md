@@ -108,11 +108,11 @@ const ParrotXray = {
 
 ## 🔥 Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🍴 Forked [ParrotXray/nekodrop](https://github.com/ParrotXray/nekodrop) from [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
-2. ⭐ Starred [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
-3. 🎯 Pushed undefined commit(s) to [ParrotXray/Mantis](https://github.com/ParrotXray/Mantis)<br>
-4. 🎯 Pushed undefined commit(s) to [ParrotXray/onnxruntime-builder](https://github.com/ParrotXray/onnxruntime-builder)<br>
-5. 📖 Created new wiki page [AF_XDP-and-XSK](https://github.com/ParrotXray/Mantis/wiki/AF_XDP-and-XSK) in [ParrotXray/Mantis](https://github.com/ParrotXray/Mantis)<br>
+1. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
+2. 🍴 Forked [ParrotXray/nekodrop](https://github.com/ParrotXray/nekodrop) from [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
+3. ⭐ Starred [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
+4. 🎯 Pushed undefined commit(s) to [ParrotXray/Mantis](https://github.com/ParrotXray/Mantis)<br>
+5. 🎯 Pushed undefined commit(s) to [ParrotXray/onnxruntime-builder](https://github.com/ParrotXray/onnxruntime-builder)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 Connect with Me
