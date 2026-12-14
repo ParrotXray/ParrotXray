@@ -108,11 +108,11 @@ const ParrotXray = {
 
 ## 🔥 Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🍴 Forked [ParrotXray/ena-unpack-look-convert](https://github.com/ParrotXray/ena-unpack-look-convert) from [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
-2. ⭐ Starred [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
-3. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
-4. 🍴 Forked [ParrotXray/nekodrop](https://github.com/ParrotXray/nekodrop) from [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
-5. ⭐ Starred [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
+1. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
+2. 🍴 Forked [ParrotXray/ena-unpack-look-convert](https://github.com/ParrotXray/ena-unpack-look-convert) from [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
+3. ⭐ Starred [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
+4. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
+5. 🍴 Forked [ParrotXray/nekodrop](https://github.com/ParrotXray/nekodrop) from [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 Connect with Me
