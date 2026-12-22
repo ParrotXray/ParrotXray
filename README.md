@@ -108,11 +108,11 @@ const ParrotXray = {
 
 ## 🔥 Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)<br>
-2. ⭐ Starred [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)<br>
-3. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
-4. 🍴 Forked [ParrotXray/ena-unpack-look-convert](https://github.com/ParrotXray/ena-unpack-look-convert) from [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
-5. ⭐ Starred [3wdjyecom/Ena-Unpack-look-convert](https://github.com/3wdjyecom/Ena-Unpack-look-convert)<br>
+1. ⭐ Starred [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db)<br>
+2. ⭐ Starred [shinycake/quill](https://github.com/shinycake/quill)<br>
+3. ⭐ Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)<br>
+4. ⭐ Starred [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)<br>
+5. 🎯 Pushed undefined commit(s) to [ParrotXray/Seminar-I-Report-Section](https://github.com/ParrotXray/Seminar-I-Report-Section)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 Connect with Me
