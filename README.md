@@ -108,11 +108,11 @@ const ParrotXray = {
 
 ## 🔥 Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [projectcalico/calico](https://github.com/projectcalico/calico)<br>
-2. ⭐ Starred [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db)<br>
-3. ⭐ Starred [shinycake/quill](https://github.com/shinycake/quill)<br>
-4. ⭐ Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)<br>
-5. ⭐ Starred [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)<br>
+1. 🍴 Forked [ParrotXray/rpi5-uefi](https://github.com/ParrotXray/rpi5-uefi) from [gourryinverse/rpi5-uefi](https://github.com/gourryinverse/rpi5-uefi)<br>
+2. ⭐ Starred [projectcalico/calico](https://github.com/projectcalico/calico)<br>
+3. ⭐ Starred [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db)<br>
+4. ⭐ Starred [shinycake/quill](https://github.com/shinycake/quill)<br>
+5. ⭐ Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 Connect with Me
