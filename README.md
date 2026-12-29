@@ -109,10 +109,10 @@ const ParrotXray = {
 ## 🔥 Recent Activity
 <!--RECENT_ACTIVITY:start-->
 1. 🎯 Pushed undefined commit(s) to [ParrotXray/rpi5-uefi](https://github.com/ParrotXray/rpi5-uefi)<br>
-2. 🍴 Forked [ParrotXray/rpi5-uefi](https://github.com/ParrotXray/rpi5-uefi) from [gourryinverse/rpi5-uefi](https://github.com/gourryinverse/rpi5-uefi)<br>
-3. ⭐ Starred [projectcalico/calico](https://github.com/projectcalico/calico)<br>
-4. ⭐ Starred [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db)<br>
-5. ⭐ Starred [shinycake/quill](https://github.com/shinycake/quill)<br>
+2. 🎯 Pushed undefined commit(s) to [ParrotXray/rpi5-uefi](https://github.com/ParrotXray/rpi5-uefi)<br>
+3. 🍴 Forked [ParrotXray/rpi5-uefi](https://github.com/ParrotXray/rpi5-uefi) from [gourryinverse/rpi5-uefi](https://github.com/gourryinverse/rpi5-uefi)<br>
+4. ⭐ Starred [projectcalico/calico](https://github.com/projectcalico/calico)<br>
+5. ⭐ Starred [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 Connect with Me
